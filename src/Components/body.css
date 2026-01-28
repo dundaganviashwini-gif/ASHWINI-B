@@ -1,0 +1,22 @@
+.main-card{
+    display: flex;
+    gap: 30px;
+    margin: 10px 20px;
+}
+
+.pizza-card{
+    
+     height: 250px;
+    width: 150px;
+    border: 1px solid black;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+
+
+.pizza-card img{
+    height: 100px;
+    width: 150px;
+    border-radius: 10px;
+}
